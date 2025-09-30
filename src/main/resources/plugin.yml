@@ -1,0 +1,4 @@
+name: SleepEverywhere
+version: '1.0-SNAPSHOT'
+main: fr.nathan.sleepEverywhere.SleepEverywhere
+api-version: '1.21'

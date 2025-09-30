@@ -1,0 +1,16 @@
+# Configuration de SleepEverywhere
+# Permet de personnaliser le comportement du plugin
+
+# Activer le sommeil dans le Nether
+enable-nether-sleep: true
+
+# Activer le sommeil dans l'End
+enable-end-sleep: true
+
+# Activer l'explosion avec shift+clic droit
+enable-shift-explosion: true
+
+# Message affiché quand le sommeil est désactivé dans une dimension
+messages:
+  nether-disabled: "&cLe sommeil dans le Nether est désactivé !"
+  end-disabled: "&cLe sommeil dans l'End est désactivé !"
